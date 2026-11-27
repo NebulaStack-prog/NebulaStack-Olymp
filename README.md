@@ -19,7 +19,7 @@ Develop strong algorithmic thinking, master competitive programming techniques, 
 | ID | Project | Links | Status |
 | ------ | -------------- | ------- | :----: |
 | **NS-I001** |For Exam| [More...](https://github.com/NebulaStack-prog/For-Exam) | ✅️ |
-| **NS-I002** |  |  | 📝 |
+| **NS-I002** |Sortcraft  | [More...](https://github.com/NebulaStack-prog/Sortcraft) | ✅️ |
 | **NS-I003** | |  | 📝 |
 | **NS-I004** |  |  | 📝 |
 
