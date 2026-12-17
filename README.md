@@ -20,7 +20,7 @@ Develop strong algorithmic thinking, master competitive programming techniques, 
 | ------ | -------------- | ------- | :----: |
 | **NS-I001** |For Exam| [More...](https://github.com/NebulaStack-prog/For-Exam) | ✅️ |
 | **NS-I002** |Sortcraft  | [More...](https://github.com/NebulaStack-prog/Sortcraft) | ✅️ |
-| **NS-I003** |Olymp Cup| [More...](https://github.com/NebulaStack-prog/Olymp-Cup) | 📝 |
+| **NS-I003** |Olymp Cup| [More...](https://github.com/NebulaStack-prog/Olymp-Cup) | ✅️ |
 
 ## 🏆 Olympiads & Competitions
 
